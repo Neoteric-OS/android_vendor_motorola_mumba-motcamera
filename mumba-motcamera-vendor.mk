@@ -28,7 +28,9 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/mumba-motcamera/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt
 
 PRODUCT_PACKAGES += \
+    com.motorola.hardware.camera.postprocess-V1-ndk_system \
     libenginepostproc.moto \
+    libmotopostprocaidlclient \
     MotoSignatureApp \
     MotCamera5 \
     MotorolaSettingsProvider \
